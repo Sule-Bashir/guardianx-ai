@@ -1,0 +1,25 @@
+nohup: ignoring input
+◇ injected env (4) from .env // tip: ◈ encrypted .env [www.dotenvx.com]
+⚡ GuardianX AI running (Socket Mode)
+[WARN]  socket-mode:SlackWebSocket:1 A pong wasn't received from the server before the timeout of 5000ms!
+[WARN]  socket-mode:SlackWebSocket:1 A ping wasn't received from the server before the timeout of 30000ms!
+[WARN]  socket-mode:SlackWebSocket:2 A pong wasn't received from the server before the timeout of 5000ms!
+[WARN]  socket-mode:SlackWebSocket:2 A ping wasn't received from the server before the timeout of 30000ms!
+DM: Production database is down
+DM: details 1782605589667
+[WARN]  socket-mode:SlackWebSocket:5 A pong wasn't received from the server before the timeout of 5000ms!
+[WARN]  socket-mode:SlackWebSocket:5 A ping wasn't received from the server before the timeout of 30000ms!
+DM: note 1782605589667 Restarted database service.
+[WARN]  socket-mode:SlackWebSocket:7 A pong wasn't received from the server before the timeout of 5000ms!
+[WARN]  socket-mode:SlackWebSocket:7 A ping wasn't received from the server before the timeout of 30000ms!
+DM: note &lt;incident_id&gt; Testing speed
+DM: Production database is down
+[WARN]  socket-mode:SlackWebSocket:10 A pong wasn't received from the server before the timeout of 5000ms!
+[WARN]  socket-mode:SlackWebSocket:10 A ping wasn't received from the server before the timeout of 30000ms!
+DM: note 1782606767826Testing speed
+[WARN]  socket-mode:SlackWebSocket:13 A pong wasn't received from the server before the timeout of 5000ms!
+[WARN]  socket-mode:SlackWebSocket:13 A ping wasn't received from the server before the timeout of 30000ms!
+[WARN]  socket-mode:SlackWebSocket:14 A pong wasn't received from the server before the timeout of 5000ms!
+[WARN]  socket-mode:SlackWebSocket:14 A ping wasn't received from the server before the timeout of 30000ms!
+[WARN]  socket-mode:SlackWebSocket:15 A pong wasn't received from the server before the timeout of 5000ms!
+[WARN]  socket-mode:SlackWebSocket:15 A ping wasn't received from the server before the timeout of 30000ms!

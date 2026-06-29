@@ -1,0 +1,541 @@
+[
+  {
+    "id": "1782564395973",
+    "level": "Critical",
+    "severity": "Critical",
+    "status": "Resolved",
+    "summary": "Production database is unavailable.",
+    "source": "Production database is down",
+    "createdAt": "2026-06-27T12:46:35.974Z"
+  },
+  {
+    "id": "1782571822671",
+    "level": "Critical",
+    "severity": "Critical",
+    "status": "Resolved",
+    "summary": "Production database is unavailable.",
+    "source": "dashboardProduction database is down",
+    "createdAt": "2026-06-27T14:50:22.673Z",
+    "timeline": [
+      {
+        "action": "Incident detected",
+        "time": "2026-06-27T14:50:22.717Z"
+      },
+      {
+        "action": "Investigating",
+        "time": "2026-06-27T14:50:26.900Z"
+      },
+      {
+        "action": "Escalated",
+        "time": "2026-06-27T14:50:29.681Z"
+      },
+      {
+        "action": "Resolved",
+        "time": "2026-06-27T14:50:36.359Z"
+      }
+    ]
+  },
+  {
+    "id": "1782584573956",
+    "level": "Critical",
+    "severity": "Critical",
+    "status": "Investigating",
+    "summary": "Production database is unavailable.",
+    "source": "Production database is down",
+    "createdAt": "2026-06-27T18:22:53.957Z",
+    "timeline": [
+      {
+        "action": "Incident detected",
+        "time": "2026-06-27T18:22:53.973Z"
+      },
+      {
+        "action": "Investigating",
+        "time": "2026-06-27T18:23:13.229Z"
+      }
+    ]
+  },
+  {
+    "id": "1782585239454",
+    "level": "Critical",
+    "severity": "Critical",
+    "status": "Investigating",
+    "summary": "Production database is unavailable.",
+    "source": "Production database is down",
+    "createdAt": "2026-06-27T18:33:59.455Z",
+    "timeline": [
+      {
+        "action": "Incident detected",
+        "time": "2026-06-27T18:33:59.470Z"
+      },
+      {
+        "action": "Investigating",
+        "time": "2026-06-27T18:34:06.668Z"
+      }
+    ]
+  },
+  {
+    "id": "1782586467471",
+    "level": "Critical",
+    "severity": "Critical",
+    "status": "Investigating",
+    "summary": "Production database is unavailable.",
+    "source": "Production database is down",
+    "createdAt": "2026-06-27T18:54:27.472Z",
+    "timeline": [
+      {
+        "action": "Incident detected",
+        "time": "2026-06-27T18:54:27.490Z"
+      },
+      {
+        "action": "Investigating",
+        "time": "2026-06-27T18:55:27.291Z"
+      },
+      {
+        "action": "Assigned to <@U0BDBTKK5RP>",
+        "time": "2026-06-27T19:12:56.929Z"
+      }
+    ],
+    "assignee": "<@U0BDBTKK5RP>"
+  },
+  {
+    "id": "1782586706214",
+    "level": "Critical",
+    "severity": "Critical",
+    "status": "Open",
+    "summary": "Production database is unavailable.",
+    "source": "Production database is down",
+    "createdAt": "2026-06-27T18:58:26.215Z",
+    "timeline": [
+      {
+        "action": "Incident detected",
+        "time": "2026-06-27T18:58:26.235Z"
+      }
+    ]
+  },
+  {
+    "id": "1782586751959",
+    "level": "Critical",
+    "severity": "Critical",
+    "status": "Investigating",
+    "summary": "Production database is unavailable.",
+    "source": "Production database is down",
+    "createdAt": "2026-06-27T18:59:11.960Z",
+    "timeline": [
+      {
+        "action": "Incident detected",
+        "time": "2026-06-27T18:59:11.981Z"
+      },
+      {
+        "action": "Investigating",
+        "time": "2026-06-27T18:59:17.042Z"
+      }
+    ]
+  },
+  {
+    "id": "1782587326838",
+    "level": "Critical",
+    "severity": "Critical",
+    "status": "Investigating",
+    "summary": "Production database is unavailable.",
+    "source": "Production database is down",
+    "createdAt": "2026-06-27T19:08:46.838Z",
+    "timeline": [
+      {
+        "action": "Incident detected",
+        "time": "2026-06-27T19:08:46.852Z"
+      },
+      {
+        "action": "Investigating",
+        "time": "2026-06-27T19:08:56.064Z"
+      }
+    ]
+  },
+  {
+    "id": "1782592729871",
+    "level": "Critical",
+    "severity": "Critical",
+    "status": "Investigating",
+    "summary": "Production database is unavailable.",
+    "source": "Production database is down",
+    "createdAt": "2026-06-27T20:38:49.871Z",
+    "timeline": [
+      {
+        "action": "Incident detected",
+        "time": "2026-06-27T20:38:49.877Z"
+      },
+      {
+        "action": "Investigating",
+        "time": "2026-06-27T20:38:58.181Z"
+      },
+      {
+        "action": "Assigned to <@U0BDBTKK5RP>",
+        "time": "2026-06-27T20:41:07.789Z"
+      }
+    ],
+    "assignee": "<@U0BDBTKK5RP>"
+  },
+  {
+    "id": "1782593105633",
+    "level": "Critical",
+    "severity": "Critical",
+    "status": "Escalated",
+    "summary": "Production database is unavailable.",
+    "source": "Production database is down",
+    "createdAt": "2026-06-27T20:45:05.633Z",
+    "timeline": [
+      {
+        "action": "Incident detected",
+        "time": "2026-06-27T20:45:05.636Z"
+      },
+      {
+        "action": "Investigating",
+        "time": "2026-06-27T20:45:18.560Z"
+      },
+      {
+        "action": "Escalated",
+        "time": "2026-06-27T20:47:02.525Z"
+      }
+    ]
+  },
+  {
+    "id": "1782593413964",
+    "level": "Critical",
+    "severity": "Critical",
+    "status": "Open",
+    "summary": "Production database is unavailable.",
+    "source": "Production database is down",
+    "createdAt": "2026-06-27T20:50:13.965Z",
+    "timeline": [
+      {
+        "action": "Incident detected",
+        "time": "2026-06-27T20:50:13.976Z"
+      }
+    ]
+  },
+  {
+    "id": "1782593456251",
+    "level": "Critical",
+    "severity": "Critical",
+    "status": "Investigating",
+    "summary": "Production database is unavailable.",
+    "source": "Production database is down",
+    "createdAt": "2026-06-27T20:50:56.252Z",
+    "timeline": [
+      {
+        "action": "Incident detected",
+        "time": "2026-06-27T20:50:56.254Z"
+      },
+      {
+        "action": "Investigating",
+        "time": "2026-06-27T20:51:00.695Z"
+      }
+    ]
+  },
+  {
+    "id": "1782594040464",
+    "level": "Critical",
+    "severity": "Critical",
+    "status": "Investigating",
+    "summary": "Production database is unavailable.",
+    "source": "Production database is down",
+    "createdAt": "2026-06-27T21:00:40.464Z",
+    "timeline": [
+      {
+        "action": "Incident detected",
+        "time": "2026-06-27T21:00:40.485Z"
+      },
+      {
+        "action": "Investigating",
+        "time": "2026-06-27T21:01:46.721Z"
+      }
+    ]
+  },
+  {
+    "id": "1782594280353",
+    "level": "Critical",
+    "severity": "Critical",
+    "status": "Investigating",
+    "summary": "Production database is unavailable.",
+    "source": "Production database is down",
+    "createdAt": "2026-06-27T21:04:40.353Z",
+    "timeline": [
+      {
+        "action": "Incident detected",
+        "time": "2026-06-27T21:04:40.357Z"
+      },
+      {
+        "action": "Investigating",
+        "time": "2026-06-27T21:04:47.595Z"
+      }
+    ]
+  },
+  {
+    "id": "1782594468382",
+    "level": "Critical",
+    "severity": "Critical",
+    "status": "Investigating",
+    "summary": "Production database is unavailable.",
+    "source": "Production database is down",
+    "createdAt": "2026-06-27T21:07:48.383Z",
+    "timeline": [
+      {
+        "action": "Incident detected",
+        "time": "2026-06-27T21:07:48.410Z"
+      },
+      {
+        "action": "Investigating",
+        "time": "2026-06-27T21:07:53.914Z"
+      }
+    ]
+  },
+  {
+    "id": "1782597979241",
+    "level": "Critical",
+    "severity": "Critical",
+    "status": "Investigating",
+    "summary": "Production database is unavailable.",
+    "source": "Production database is down",
+    "createdAt": "2026-06-27T22:06:19.242Z",
+    "timeline": [
+      {
+        "action": "Incident detected",
+        "time": "2026-06-27T22:06:19.265Z"
+      },
+      {
+        "action": "Investigating",
+        "time": "2026-06-27T22:06:24.333Z"
+      }
+    ]
+  },
+  {
+    "id": "1782600483371",
+    "level": "Critical",
+    "severity": "Critical",
+    "status": "Investigating",
+    "summary": "Production database is unavailable.",
+    "source": "Production database is down",
+    "createdAt": "2026-06-27T22:48:03.372Z",
+    "timeline": [
+      {
+        "action": "Incident detected",
+        "time": "2026-06-27T22:48:03.405Z"
+      },
+      {
+        "action": "Investigating",
+        "time": "2026-06-27T22:48:09.714Z"
+      }
+    ]
+  },
+  {
+    "id": "1782600605405",
+    "level": "Critical",
+    "severity": "Critical",
+    "status": "Open",
+    "summary": "Production database is unavailable.",
+    "source": "note 1782600483371 Restarted database service.",
+    "createdAt": "2026-06-27T22:50:05.406Z",
+    "timeline": [
+      {
+        "action": "Incident detected",
+        "time": "2026-06-27T22:50:05.407Z"
+      }
+    ]
+  },
+  {
+    "id": "1782600959211",
+    "level": "Critical",
+    "severity": "Critical",
+    "status": "Investigating",
+    "summary": "Production database is unavailable.",
+    "source": "Production database is down",
+    "createdAt": "2026-06-27T22:55:59.212Z",
+    "timeline": [
+      {
+        "action": "Incident detected",
+        "time": "2026-06-27T22:55:59.225Z"
+      },
+      {
+        "action": "Investigating",
+        "time": "2026-06-27T22:56:12.473Z"
+      }
+    ]
+  },
+  {
+    "id": "1782602419553",
+    "level": "Critical",
+    "severity": "Critical",
+    "status": "Resolved",
+    "summary": "Production database is unavailable.",
+    "source": "Production database is down",
+    "createdAt": "2026-06-27T23:20:19.553Z",
+    "timeline": [
+      {
+        "action": "Incident detected",
+        "time": "2026-06-27T23:20:19.586Z"
+      },
+      {
+        "action": "Investigating",
+        "time": "2026-06-27T23:20:24.024Z"
+      },
+      {
+        "action": "Escalated",
+        "time": "2026-06-27T23:22:41.384Z"
+      },
+      {
+        "action": "Resolved",
+        "time": "2026-06-27T23:22:45.487Z"
+      }
+    ]
+  },
+  {
+    "id": "1782602984348",
+    "level": "Critical",
+    "severity": "Critical",
+    "status": "Open",
+    "summary": "Production database is unavailable.",
+    "source": "Production database is down",
+    "createdAt": "2026-06-27T23:29:44.350Z",
+    "timeline": [
+      {
+        "action": "Incident detected",
+        "time": "2026-06-27T23:29:44.371Z"
+      }
+    ]
+  },
+  {
+    "id": "1782603020722",
+    "level": "Critical",
+    "severity": "Critical",
+    "status": "Investigating",
+    "summary": "Production database is unavailable.",
+    "source": "Production database is down",
+    "createdAt": "2026-06-27T23:30:20.722Z",
+    "timeline": [
+      {
+        "action": "Incident detected",
+        "time": "2026-06-27T23:30:20.724Z"
+      },
+      {
+        "action": "Investigating",
+        "time": "2026-06-27T23:30:25.954Z"
+      }
+    ],
+    "notes": [
+      {
+        "note": "Restarted database service.",
+        "time": "2026-06-27T23:38:57.386Z"
+      }
+    ]
+  },
+  {
+    "id": "1782604219202",
+    "level": "Critical",
+    "severity": "Critical",
+    "status": "Investigating",
+    "summary": "Production database is unavailable.",
+    "source": "Production database is down",
+    "createdAt": "2026-06-27T23:50:19.203Z",
+    "timeline": [
+      {
+        "action": "Incident detected",
+        "time": "2026-06-27T23:50:19.211Z"
+      },
+      {
+        "action": "Investigating",
+        "time": "2026-06-27T23:50:23.059Z"
+      }
+    ],
+    "notes": [
+      {
+        "note": "Database restarted successfully.",
+        "time": "2026-06-27T23:52:07.227Z"
+      }
+    ]
+  },
+  {
+    "id": "1782605589667",
+    "level": "Critical",
+    "severity": "Critical",
+    "status": "Investigating",
+    "summary": "Production database is unavailable.",
+    "source": "Production database is down",
+    "createdAt": "2026-06-28T00:13:09.668Z",
+    "timeline": [
+      {
+        "action": "Incident detected",
+        "time": "2026-06-28T00:13:09.709Z"
+      },
+      {
+        "action": "Investigating",
+        "time": "2026-06-28T00:13:13.734Z"
+      }
+    ],
+    "notes": [
+      {
+        "note": "Restarted database service.",
+        "time": "2026-06-28T00:21:22.555Z"
+      }
+    ]
+  },
+  {
+    "id": "1782606767826",
+    "level": "Critical",
+    "severity": "Critical",
+    "status": "Investigating",
+    "summary": "Production database is unavailable.",
+    "source": "Production database is down",
+    "createdAt": "2026-06-28T00:32:47.828Z",
+    "timeline": [
+      {
+        "action": "Incident detected",
+        "time": "2026-06-28T00:32:47.843Z"
+      },
+      {
+        "action": "Investigating",
+        "time": "2026-06-28T00:37:22.097Z"
+      }
+    ]
+  },
+  {
+    "id": "1782672047463",
+    "level": "Critical",
+    "severity": "Critical",
+    "status": "Open",
+    "summary": "Production database is unavailable.",
+    "source": "Production database is down",
+    "createdAt": "2026-06-28T18:40:47.464Z",
+    "timeline": [
+      {
+        "action": "Incident detected",
+        "time": "2026-06-28T18:40:47.469Z"
+      }
+    ]
+  },
+  {
+    "id": "1782731169339",
+    "level": "Critical",
+    "severity": "Critical",
+    "status": "Resolved",
+    "summary": "Production database is unavailable.",
+    "source": "Production database is down",
+    "createdAt": "2026-06-29T11:06:09.341Z",
+    "timeline": [
+      {
+        "action": "Incident detected",
+        "time": "2026-06-29T11:06:09.345Z"
+      },
+      {
+        "action": "Investigating",
+        "time": "2026-06-29T11:06:35.361Z"
+      },
+      {
+        "action": "Escalated",
+        "time": "2026-06-29T11:06:46.139Z"
+      },
+      {
+        "action": "Resolved",
+        "time": "2026-06-29T11:06:49.237Z"
+      }
+    ]
+  }
+]
