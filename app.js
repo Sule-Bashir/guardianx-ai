@@ -2,6 +2,7 @@
 require("dotenv").config();
 
 const { App } = require("@slack/bolt");
+const express = require('express');
 
 // Import services
 const { detectIncident } = require("./services/incidents/detector");
@@ -314,8 +315,30 @@ app.error(async (error) => {
 // --- START ---
 
 (async () => {
+  // Start the Slack app
   await app.start();
   console.log("⚡ GuardianX AI running (Socket Mode)");
+  
+  // Start HTTP server for Render
+  const httpApp = express();
+  const port = process.env.PORT || 10000;
+  
+  httpApp.get('/', (req, res) => {
+    res.send('GuardianX AI is running! ✅');
+  });
+  
+  httpApp.get('/health', (req, res) => {
+    res.status(200).json({ 
+      status: 'ok', 
+      uptime: process.uptime(),
+      timestamp: new Date().toISOString()
+    });
+  });
+  
+  httpApp.listen(port, () => {
+    console.log(`✅ HTTP server running on port ${port} for Render`);
+  });
+  
   console.log("🏆 Technologies: Slack AI | MCP Server | Real-Time Search API");
   console.log("📋 Commands: help, search, analyze, mcp task, dashboard");
 })();
